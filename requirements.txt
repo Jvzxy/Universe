@@ -1,0 +1,4 @@
+numpy
+pillow>=9.1
+imageio-ffmpeg   # bundles ffmpeg so --mp4 works with no manual install
+pygame           # only needed for live mode

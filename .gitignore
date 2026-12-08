@@ -1,0 +1,16 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# generated outputs (the images in assets/ are kept)
+/*.png
+/*.mp4
+/*.gif
+out/
