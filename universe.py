@@ -150,7 +150,7 @@ METEOR_LIFE = 0.9
 
 class UniverseRenderer(Canvas):
     def __init__(self, width, height, font_size=None, font_path=None, seed=7,
-                 caption="@yourname.ascii", loop=24.0, shift=0.0, hud=True, tilt=0.0, **_):
+                 caption="@jvzxy.ascii", loop=24.0, shift=0.0, hud=True, tilt=0.0, **_):
         self._setup_canvas(width, height, font_size, font_path, loop, caption, hud, tilt)
         rng = np.random.default_rng(seed)
         self.cam = 8.0

@@ -150,7 +150,7 @@ def main():
     ap.add_argument("--loop", type=float, default=24.0, help="seconds per loop (default 24)")
     ap.add_argument("--shift", type=float, default=0.0,
                     help="move the scene sideways as a fraction of the width (e.g. 0.15)")
-    ap.add_argument("--caption", default="@yourname.ascii", help="small text in the top-left corner")
+    ap.add_argument("--caption", default="@jvzxy.ascii", help="small text in the top-left corner")
     ap.add_argument("--no-hud", action="store_true", help="hide all the little text overlays")
     ap.add_argument("--font-size", type=int, help="pixels; bigger = chunkier characters")
     ap.add_argument("--font", help="path to a .ttf monospace font")
